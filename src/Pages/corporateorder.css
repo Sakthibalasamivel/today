@@ -1,0 +1,75 @@
+.img1{
+    width: 45vw;
+    height: 85vh;
+}
+.cotext{
+    width: 50vw;
+    height: 72vh;
+    border: 2px solid black;padding: 10px;
+    padding-left: 63px;
+    padding-top: 80px;
+}
+.codiv{
+    display: flex;
+}
+.cotext h1{
+    font-size: 60px;
+} 
+.cotext h2{
+    font-size: 48px;
+}
+.cotext h4{
+    font-size: 27px;
+}
+.cotext p{
+    font-size: 27px;
+    font-weight:400
+}
+button{
+    width: 590px;
+    height: 70px;
+    font-size: 24px;
+    background-color: black;
+    color: white;
+}
+.img2{
+    width: 95vw;
+    padding: 0vh 2.5vw;
+    border-bottom-left-radius: 180px;
+    border-bottom-right-radius: 80px;
+    border-top-right-radius: 180px;
+    border-top-left-radius: 80px;
+    /* height: 40vh; */
+    
+}
+.coimg{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px 0px;
+}
+.manimg{
+    width: 350px;
+}
+.mantext{
+    font-size: 25px;
+    text-align: center;
+}
+.mandiv{
+    display: flex;
+    justify-content: space-around;
+}
+.view{
+    font-size: 15px;
+    color: blue;
+    text-align: center;
+}
+.icon{
+    font-size: 18px;
+    position: relative;
+    top: 5px;
+}
+.cop{
+    font-size: 13px;
+    padding: 70px;
+    color: rgb(189, 185, 185);
+}

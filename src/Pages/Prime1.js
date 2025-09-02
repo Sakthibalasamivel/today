@@ -1,0 +1,80 @@
+export const obj2=[
+    {
+        img:"./src/assets/prime1.webp",
+        img1:"../src/assets/prime1.webp",
+        headtitle:"EXTRA ₹100 off",
+        title:"100 Hours Playback",
+        rating:"4.8",
+        product:"Boat airpodes 181 pro",
+        circletext:"+2",
+        price:"999",
+        del:"4990",
+        offer:"80",
+        id:0
+    },
+    {
+        img:"./src/assets/prime2.webp",
+        img1:"../src/assets/prime2.webp",
+        headtitle:"Best Seller",
+        title:"35 Hours Playback",
+        rating:"4.9",
+        product:"Boat airpodes Alpha",
+        circletext:"+5",
+        price:"799",
+        del:"3490",
+        offer:"77",
+        id:1
+    },
+    {
+        img:"./src/assets/prime3.webp",
+        img:"../src/assets/prime3.webp",
+        headtitle:"Best Seller",
+        title:"BT calling",
+        rating:"4.5",
+        product:"Boat Wave Sigma 3",
+        circletext:"+5",
+        price:"1499",
+        del:"8999",
+        offer:"83",
+        id:2
+    },
+    {
+        img:"./src/assets/prime4.webp",
+        img1:"../src/assets/prime4.webp",
+        headtitle:"Best Seller",
+        title:"70 Hours Playback",
+        rating:"4.7",
+        product:"Boat Rockerz 450 pro",
+        circletext:"+2",
+        price:"1699",
+        del:"3990",
+        offer:"57",
+        id:3
+    },
+    {
+        img:"./src/assets/prime5.webp",
+        img1:"../src/assets/prime5.webp",
+        headtitle:"Best Seller",
+        title:"60 Hours Playback",
+        rating:"4.8",
+        product:"Boat Rockerz 255 pro+",
+        circletext:"+2",
+        price:"1199",
+        del:"3990",
+        offer:"70",
+        id:4
+    },
+    {
+        img:"./src/assets/prime6.webp",
+        img1:"../src/assets/prime6.webp",
+        headtitle:"EXTRA ₹100 off",
+        title:"20000 mAh Battery",
+        rating:"5.0",
+        product:"Energyshroom PB401",
+        circletext:"+2",
+        price:"1699",
+        del:"4990",
+        offer:"62",
+        id:5
+    }
+]

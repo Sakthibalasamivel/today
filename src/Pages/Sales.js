@@ -1,0 +1,80 @@
+export const obj=[
+    {
+        img:"./src/assets/airpodes311.webp",
+        img1:"../src/assets/airpodes311.webp",
+        headtitle:"New Launch",
+        title:"50 Hours Playback",
+        rating:"5.0",
+        product:"Boat airpodes311 pro",
+        circletext:"+2",
+        price:"899",
+        del:"4990",
+        offer:"82",
+        id:0
+    },
+    {
+        img:"./src/assets/sale2.webp",
+        img1:"../src/assets/sale2.webp",
+        headtitle:"Trending",
+        title:"20 Hours Playback",
+        rating:"4.9",
+        product:"Boat Rockerz 235 pro",
+        circletext:"+1",
+        price:"899",
+        del:"1990",
+        offer:"55",
+        id:1
+    },
+    {
+        img:"./src/assets/sale3.webp",
+        img1:"../src/assets/sale3.webp",
+        headtitle:"Engraving Available",
+        title:"40 Hours Playback",
+        rating:"4.8",
+        product:"Boat airpodes 161",
+        circletext:"+3",
+        price:"899",
+        del:"2490",
+        offer:"64",
+        id:2
+    },
+    {
+        img:"./src/assets/sale4.webp",
+        img1:"../src/assets/sale4.webp",
+        headtitle:"New Launch",
+        title:"BT calling",
+        rating:"5.0",
+        product:"Boat Storm call 3 plus",
+        circletext:"+1",
+        price:"1,499",
+        del:"7499",
+        offer:"81",
+        id:3
+    },
+    {
+        img:"./src/assets/sale5.webp",
+        img1:"../src/assets/sale5.webp",
+        headtitle:"Trending",
+        title:"12 Hours Playback",
+        rating:"4.8",
+        product:"Boat Stone 350",
+        circletext:"+1",
+        price:"1,799",
+        del:"3490",
+        offer:"48",
+        id:4
+    },
+    {
+        img:"./src/assets/sale6.webp",
+        img1:"../src/assets/sale6.webp",
+        headtitle:"EXTRA ₹100 off",
+        title:"10000 mAh Battery",
+        rating:"5.0",
+        product:"Boat Energyshroom PB300 pro",
+        circletext:"+1",
+        price:"1,399",
+        del:"3499",
+        offer:"60",
+        id:5
+    }
+]

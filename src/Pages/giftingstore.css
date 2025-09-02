@@ -1,0 +1,28 @@
+.gift1{
+    width: 100vw;
+    height: 90vh;
+}
+.headtitle{
+    text-align: center;
+    padding: 60px 0px;
+}
+div h2{
+    font-size: 32px;
+}
+div h1{
+    font-size: 60px;
+}
+.gift2{
+    width: 100vw;
+    height: 90vh;
+}
+.gift3{
+    width: 100vw;
+    height: 55vh;
+    padding-top: 20px;
+}
+.gift4{
+    width: 100vw;
+    height: 100vh;
+    padding: 20px 0px;
+}
